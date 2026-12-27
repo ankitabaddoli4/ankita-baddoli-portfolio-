@@ -32,8 +32,8 @@
 
 ## Internship Experience & Training
 
-### 1. Java Full Stack Development Trainee
-**Destination Career | December 2026 – Present**
+### 1. Java Full Stack Development Intern 
+**Destination Career | December 2026 – May 2026**
 
 - Developing practical skills in Core Java, object-oriented programming, and SQL.
 - Practicing methods, arrays, two-dimensional arrays, and programming fundamentals.
