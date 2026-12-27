@@ -1,238 +1,441 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ankita Baddoli — AI, Python and Java developer portfolio.">
-    <title>Ankita Baddoli | Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="Ankita Baddoli's portfolio showcasing AI, machine learning, Java, Python and full-stack development projects.">
+
+  <title>Ankita Baddoli | AI Engineer & Full Stack Developer</title>
+
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
 </head>
+
 <body>
-    <header class="header">
-        <nav class="container nav" aria-label="Main navigation">
-            <a class="logo" href="#home">AB<span>.</span></a>
-            <button class="menu-toggle" aria-label="Toggle navigation"
-                    aria-expanded="false" aria-controls="nav-links">☰</button>
-            <div class="nav-links" id="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="#experience">Experience</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
 
-    <main>
-        <section id="home" class="hero">
-            <div class="container hero-grid">
-                <div>
-                    <div class="availability"><span class="dot"></span> Open to Work</div>
-                    <p class="eyebrow">AI · PYTHON · JAVA</p>
-                    <h1>Hi, I'm <span>Ankita Baddoli.</span></h1>
-                    <p class="hero-description">
-                        AI &amp; ML graduate building practical AI applications,
-                        REST APIs and full-stack software solutions using
-                        Python, Java and modern web technologies.
-                    </p>
-                    <div class="actions">
-                        <a class="btn primary" href="#projects">Explore Projects</a>
-                        <a class="btn secondary" href="cv1.pdf" download>Download Resume</a>
-                    </div>
-                    <div class="social-links">
-                        <a href="https://github.com/ankitabaddoli4"
-                           target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                        <a href="https://www.linkedin.com/in/ankita-baddoli-62816027a/"
-                           target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                    </div>
-                </div>
-                <div class="portrait">
-                    <img class="hero-photo" src="./images/profile.jpg"
-                         alt="Ankita Baddoli">
-                </div>
-            </div>
-        </section>
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">AB<span>.</span></a>
 
-        <section id="about" class="section">
-            <div class="container">
-                <p class="eyebrow">01 / INTRODUCTION</p>
-                <h2>About Me</h2>
-                <div class="panel">
-                    <p>
-                        I am a 2026 B.Tech graduate in Artificial Intelligence
-                        and Machine Learning with a CGPA of 8.87/10.
-                        My projects include AI-powered applications, Python
-                        REST APIs and full-stack software.
-                    </p>
-                    <p>
-                        I am currently pursuing Java Full Stack Development
-                        training at Destination Career. I previously completed
-                        a Python Developer internship at The Developers Arena.
-                        I enjoy building applications that solve practical problems.
-                    </p>
-                    <p>
-                        I am open to entry-level AI Engineer, Python Developer,
-                        Java Developer and Software Engineer opportunities.
-                    </p>
-                </div>
-            </div>
-        </section>
+      <button class="menu-toggle"
+              type="button"
+              aria-label="Toggle navigation"
+              aria-expanded="false">
+        ☰
+      </button>
 
-        <section id="skills" class="section alternate">
-            <div class="container">
-                <p class="eyebrow">02 / TOOLKIT</p>
-                <h2>Technical Skills</h2>
-                <div class="skills-grid">
-                    <div class="panel">
-                        <h3>Languages</h3>
-                        <div class="tags">
-                            <span>Python</span><span>Java</span>
-                            <span>SQL</span><span>JavaScript</span>
-                        </div>
-                    </div>
-                    <div class="panel">
-                        <h3>Backend &amp; Database</h3>
-                        <div class="tags">
-                            <span>Spring Boot</span><span>FastAPI</span>
-                            <span>Flask</span><span>Hibernate</span>
-                            <span>MySQL</span><span>REST APIs</span>
-                        </div>
-                    </div>
-                    <div class="panel">
-                        <h3>AI &amp; Machine Learning</h3>
-                        <div class="tags">
-                            <span>Machine Learning</span><span>LLMs</span>
-                            <span>RAG</span><span>LangChain</span>
-                            <span>Prompt Engineering</span>
-                        </div>
-                    </div>
-                    <div class="panel">
-                        <h3>Frontend &amp; Tools</h3>
-                        <div class="tags">
-                            <span>React</span><span>HTML</span><span>CSS</span>
-                            <span>Git</span><span>GitHub</span><span>Postman</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-        <section id="projects" class="section">
-            <div class="container">
-                <p class="eyebrow">03 / SELECTED WORK</p>
-                <h2>Featured Projects</h2>
-                <div class="project-grid">
-                    <article class="project-card">
-                        <p class="project-type">FULL STACK + AI</p>
-                        <h3>AI-Powered Employee Management System</h3>
-                        <p>
-                            Built a full-stack application to manage employee
-                            records, departments, job roles and salary information,
-                            with an AI assistant for employee-related queries.
-                        </p>
-                        <div class="tags">
-                            <span>Java</span><span>Spring Boot</span>
-                            <span>React</span><span>MySQL</span>
-                        </div>
-                    </article>
-                    <article class="project-card">
-                        <p class="project-type">GENERATIVE AI</p>
-                        <h3>CareerNexus AI</h3>
-                        <p>
-                            Built an AI career copilot using retrieval-augmented
-                            generation for resume analysis, job description
-                            matching and career assistance.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span><span>LangChain</span>
-                            <span>RAG</span><span>FastAPI</span>
-                        </div>
-                    </article>
-                    <article class="project-card">
-                        <p class="project-type">MACHINE LEARNING + IOT</p>
-                        <h3>AI Accident Prediction &amp; Portable Airbag</h3>
-                        <p>
-                            Worked on an accident prediction and safety prototype
-                            combining machine learning, embedded hardware and
-                            emergency communication.
-                        </p>
-                        <div class="tags">
-                            <span>TinyML</span><span>ESP32</span>
-                            <span>LSTM</span><span>IoT</span>
-                        </div>
-                    </article>
-                    <article class="project-card">
-                        <p class="project-type">BACKEND DEVELOPMENT</p>
-                        <h3>Task Management REST API</h3>
-                        <p>
-                            Developed a Python-based REST API for managing tasks
-                            with CRUD operations and structured backend endpoints.
-                        </p>
-                        <div class="tags">
-                            <span>Python</span><span>Flask</span><span>REST API</span>
-                        </div>
-                    </article>
-                </div>
-                <a class="text-link" href="https://github.com/ankitabaddoli4"
-                   target="_blank" rel="noopener noreferrer">View GitHub repositories ↗</a>
-            </div>
-        </section>
+  <main>
 
-        <section id="experience" class="section alternate">
-            <div class="container">
-                <p class="eyebrow">04 / CAREER</p>
-                <h2>Experience &amp; Education</h2>
-                <div class="timeline">
-                    <article class="panel">
-                        <p class="project-type">DEC 2026 – PRESENT</p>
-                        <h3>Java Full Stack Development Trainee</h3>
-                        <p>Destination Career</p>
-                        <p>
-                            Developing skills in Core Java, OOP, arrays,
-                            SQL and full-stack application development.
-                        </p>
-                    </article>
-                    <article class="panel">
-                        <p class="project-type">FEB 2026 – MAY 2026</p>
-                        <h3>Python Developer Intern</h3>
-                        <p>The Developers Arena · Remote</p>
-                        <p>
-                            Worked on Python applications, REST APIs,
-                            CRUD operations and Git-based development.
-                        </p>
-                    </article>
-                    <article class="panel">
-                        <p class="project-type">GRADUATED 2026</p>
-                        <h3>B.Tech – Artificial Intelligence &amp; ML</h3>
-                        <p>Sharnbasva University</p>
-                        <p>CGPA: 8.87 / 10</p>
-                    </article>
-                </div>
-            </div>
-        </section>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
 
-        <section id="contact" class="section contact">
-            <div class="container">
-                <p class="eyebrow">05 / GET IN TOUCH</p>
-                <h2>Let's Connect</h2>
-                <p>I'm open to entry-level AI, Python and Java software development opportunities.</p>
-                <div class="actions">
-                    <a class="btn primary" href="mailto:ankitabaddoli4@gmail.com">Email Me</a>
-                    <a class="btn secondary"
-                       href="https://www.linkedin.com/in/ankita-baddoli-62816027a/"
-                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                </div>
-            </div>
-        </section>
-    </main>
+        <div class="hero-content">
+          <p class="eyebrow">
+            AI ENGINEER · PYTHON · JAVA
+          </p>
 
-    <footer>
-        <div class="container footer-content">
-            <p>© <span id="year">2026</span> Ankita Baddoli</p>
-            <a href="#home">Back to top ↑</a>
+          <h1>Hi, I'm Ankita Baddoli</h1>
+
+          <h2>Building practical AI solutions with Python and Java.</h2>
+
+          <p>
+            B.Tech Artificial Intelligence and Machine Learning graduate
+            with a CGPA of 8.87/10, experience in Python development,
+            and ongoing Java Full Stack Development training.
+            I build AI-powered applications, REST APIs and
+            database-driven web applications.
+          </p>
+
+          <div class="availability">
+            <span class="dot"></span>
+            Open to Work
+          </div>
+
+          <div class="actions">
+            <a href="./cv1.pdf"
+               class="btn primary"
+               target="_blank"
+               rel="noopener">
+              View Resume
+            </a>
+
+            <a href="./cv1.pdf"
+               class="btn secondary"
+               download="Ankita_Baddoli_Resume.pdf">
+              Download Resume
+            </a>
+
+            <a href="#projects" class="btn secondary">
+              View Projects
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/ankitabaddoli4"
+               target="_blank"
+               rel="noopener">GitHub</a>
+
+            <a href="https://www.linkedin.com/in/ankita-baddoli-62816027a/"
+               target="_blank"
+               rel="noopener">LinkedIn</a>
+
+            <a href="mailto:ankitabaddoli4@gmail.com">Email</a>
+          </div>
         </div>
-    </footer>
+
+        <div class="portrait">
+          <img src="./images/profile.jpg"
+               alt="Ankita Baddoli"
+               class="hero-photo">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section alternate">
+      <div class="container">
+        <h2>About Me</h2>
+
+        <div class="panel">
+          <p>
+            I am a 2026 Artificial Intelligence and Machine Learning
+            graduate with an interest in developing practical software
+            and intelligent applications.
+          </p>
+
+          <p>
+            My experience includes Python development, REST API
+            integration, database management and AI-powered projects.
+            I am currently expanding my skills in Java Full Stack
+            Development, including Core Java, OOP, SQL, Spring Boot
+            and Hibernate.
+          </p>
+
+          <p>
+            I am seeking entry-level opportunities in AI Engineering,
+            Python Development, Java Development and Software Engineering.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+
+          <div class="panel">
+            <h3>Programming Languages</h3>
+            <div class="tags">
+              <span>Java</span>
+              <span>Python</span>
+              <span>SQL</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Backend Development</h3>
+            <div class="tags">
+              <span>Spring Boot</span>
+              <span>Hibernate</span>
+              <span>JDBC</span>
+              <span>Flask</span>
+              <span>FastAPI</span>
+              <span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Frontend Development</h3>
+            <div class="tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>React</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>AI & Machine Learning</h3>
+            <div class="tags">
+              <span>Machine Learning</span>
+              <span>Generative AI</span>
+              <span>LLMs</span>
+              <span>RAG</span>
+              <span>Prompt Engineering</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Databases</h3>
+            <div class="tags">
+              <span>MySQL</span>
+              <span>SQLite</span>
+              <span>SQL Queries</span>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Tools & Concepts</h3>
+            <div class="tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>Postman</span>
+              <span>VS Code</span>
+              <span>OOP</span>
+              <span>Maven</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section alternate">
+      <div class="container">
+        <h2>Experience</h2>
+
+        <div class="timeline">
+
+          <!-- First Experience: Java -->
+          <div class="timeline-item panel">
+            <p class="timeline-date eyebrow">
+              DEC 2026 – PRESENT
+            </p>
+
+            <h3>Java Full Stack Development Intern</h3>
+
+            <p><strong>Destination Career</strong></p>
+
+            <ul>
+              <li>
+                Developing practical skills in Core Java,
+                object-oriented programming, and SQL.
+              </li>
+
+              <li>
+                Practicing methods, arrays, two-dimensional arrays,
+                and programming fundamentals.
+              </li>
+
+              <li>
+                Expanding knowledge of Spring Boot, Hibernate,
+                and REST APIs through projects.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Second Experience: Python -->
+          <div class="timeline-item panel">
+            <p class="timeline-date eyebrow">
+              FEB 2026 – MAY 2026
+            </p>
+
+            <h3>Python Developer Intern</h3>
+
+            <p>
+              <strong>The Developers Arena</strong> | Remote
+            </p>
+
+            <ul>
+              <li>
+                Developed Python-based applications and practiced
+                backend development using Flask and REST APIs.
+              </li>
+
+              <li>
+                Implemented CRUD operations, database integration
+                and API testing using Postman.
+              </li>
+
+              <li>
+                Used Git and GitHub to manage source code and
+                maintain development projects.
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Featured Projects</h2>
+
+        <div class="project-grid">
+
+          <article class="project-card">
+            <h3>AI-Powered Employee Management System</h3>
+
+            <p>
+              A full-stack employee management application with
+              employee records, department management, dashboard
+              functionality and an AI assistant integration.
+            </p>
+
+            <div class="tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Hibernate</span>
+              <span>React</span>
+              <span>MySQL</span>
+              <span>AI</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>CareerNexus AI</h3>
+
+            <p>
+              An AI career assistant that analyzes resumes against
+              job descriptions, identifies skill gaps and provides
+              personalized career recommendations using RAG.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>LangChain</span>
+              <span>RAG</span>
+              <span>Streamlit</span>
+              <span>FastAPI</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>AI Accident Prediction & Portable Airbag</h3>
+
+            <p>
+              An intelligent road safety project focused on
+              accident prediction using machine learning and
+              embedded systems, with a proposed portable
+              airbag and emergency alert mechanism.
+            </p>
+
+            <div class="tags">
+              <span>Machine Learning</span>
+              <span>LSTM</span>
+              <span>ESP32</span>
+              <span>IoT</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Task Management REST API</h3>
+
+            <p>
+              A backend application for managing tasks through
+              RESTful endpoints, including task creation,
+              retrieval, updates and deletion.
+            </p>
+
+            <div class="tags">
+              <span>Python</span>
+              <span>Flask</span>
+              <span>REST API</span>
+              <span>SQL</span>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="actions">
+          <a href="https://github.com/ankitabaddoli4"
+             class="btn primary"
+             target="_blank"
+             rel="noopener">
+            Explore GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section alternate">
+      <div class="container">
+        <h2>Education</h2>
+
+        <div class="panel">
+          <p class="eyebrow">2022 – 2026</p>
+
+          <h3>B.Tech in Artificial Intelligence and Machine Learning</h3>
+
+          <p><strong>Sharnbasva University</strong></p>
+
+          <p>CGPA: <strong>8.87 / 10</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact Me</h2>
+
+        <div class="panel">
+          <p>
+            I am open to entry-level opportunities in AI Engineering,
+            Python Development, Java Development and Software Engineering.
+          </p>
+
+          <div class="actions">
+            <a href="mailto:ankitabaddoli4@gmail.com"
+               class="btn primary">
+              Send Email
+            </a>
+
+            <a href="https://www.linkedin.com/in/ankita-baddoli-62816027a/"
+               class="btn secondary"
+               target="_blank"
+               rel="noopener">
+              Connect on LinkedIn
+            </a>
+
+            <a href="./cv1.pdf"
+               class="btn secondary"
+               download="Ankita_Baddoli_Resume.pdf">
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="year">2026</span> Ankita Baddoli.
+        All rights reserved.
+      </p>
+
+      <a href="#home">Back to Top ↑</a>
+    </div>
+  </footer>
+
 </body>
 </html>
